@@ -1,0 +1,51 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.opacity-100
+{
+    opacity: 100%;
+}
+
+.opacity-0
+{
+    opacity: 0%;
+}
+
+.bg-red
+{
+    background-color: red;
+}
+
+.bg-black
+{
+    background-color: black;
+}
+
+.image-frame #white-lamp
+{
+    position: absolute;
+    top: 0px;
+    right: 0px;
+}
+
+.image-frame #yellow-lamp
+{
+    position: absolute;
+    top: 0px;
+    right: 41px;
+}
+
+.position-relative
+{
+    position: relative;
+}
+
+.image-frame
+{
+    height: 360px;
+    width: 270px;
+}
